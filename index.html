@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Student Management System</h1>
+
+        <div class="section form-container">
+            <input type="text" id="studentName" placeholder="Student Name">
+            <input type="number" id="studentGrade" placeholder="Student Grade">
+            <button onclick="addStudent()">Add Student</button>
+        </div>
+
+        <div class="section search-container">
+            <input type="text" id="searchName" placeholder="Search by name..." oninput="filterAndDisplay()">
+            <input type="number" id="filterGrade" placeholder="Min Grade" oninput="filterAndDisplay()">
+        </div>
+
+        <hr>
+
+        <div class="section analytics-actions">
+            <button onclick="calculateAverage()">Calculate Average</button>
+            <button onclick="findTopStudent()">Find Top Student</button>
+        </div>
+
+        <div id="analyticsResult" class="analytics-display"></div>
+
+        <table id="studentTable">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Grade</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="studentList">
+                </tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
